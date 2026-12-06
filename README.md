@@ -23,6 +23,7 @@
 | [0744-find-smallest-letter-greater-than-target](https://github.com/gitdhruv-tech/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0905-sort-array-by-parity](https://github.com/gitdhruv-tech/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/gitdhruv-tech/DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1002-find-common-characters](https://github.com/gitdhruv-tech/DSA/tree/master/1002-find-common-characters) |
 | [1051-height-checker](https://github.com/gitdhruv-tech/DSA/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/gitdhruv-tech/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/gitdhruv-tech/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -56,6 +57,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/gitdhruv-tech/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/gitdhruv-tech/DSA/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/gitdhruv-tech/DSA/tree/master/0771-jewels-and-stones) |
+| [1002-find-common-characters](https://github.com/gitdhruv-tech/DSA/tree/master/1002-find-common-characters) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/gitdhruv-tech/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/gitdhruv-tech/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/gitdhruv-tech/DSA/tree/master/1512-number-of-good-pairs) |
@@ -94,6 +96,7 @@
 | [0500-keyboard-row](https://github.com/gitdhruv-tech/DSA/tree/master/0500-keyboard-row) |
 | [0709-to-lower-case](https://github.com/gitdhruv-tech/DSA/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/gitdhruv-tech/DSA/tree/master/0771-jewels-and-stones) |
+| [1002-find-common-characters](https://github.com/gitdhruv-tech/DSA/tree/master/1002-find-common-characters) |
 | [1108-defanging-an-ip-address](https://github.com/gitdhruv-tech/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/gitdhruv-tech/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/gitdhruv-tech/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
